@@ -6,11 +6,13 @@ in any terminal, and as sprites in Kitty and Ghostty (C99, the C library
 and libm, nothing else). Upstream is the `upstream` remote; the
 `asciiverse` branch carries the changes below.
 
-Built from upstream `master` at `d0b5b1c` (2026-10-17), the newest commit
-when this was packaged (2026-10-18). It is four commits after the v1.7.0
-tag (2026-10-12) and they touch only the README, its docs and a Nix flake,
-so the program is v1.7.0's; the version here is 1.7.0+20261017. Upstream is
-very active: take the newest commit, or the newest tag, when updating.
+Built from upstream `master` at `4cabce5`, the v1.8.0 release
+(2026-11-18), merged into the `asciiverse` branch on 2026-12-06. First
+packaged from `d0b5b1c` (2026-10-17, v1.7.0 plus README commits) on
+2026-10-18. Upstream is very active: take the newest commit, or the newest
+tag, when updating, and merge it in (the branch is published, so no
+rebasing). Upstream's `install.yml` comes back with some merges; delete it
+again (see Packaging).
 
 ## Licence
 
